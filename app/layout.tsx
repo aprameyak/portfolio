@@ -9,10 +9,13 @@ const geist = Geist({
   variable: "--font-geist",
 })
 
+const description =
+  "Aprameya Kannan is a computer science student at the University of Maryland who has interned at Microsoft and Lockheed Martin. Experience, projects and certifications."
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://aprameyakannan.com"),
-  title: "Aprameya Kannan",
-  description: "Aprameya Kannan - Full-stack web developer specializing in TypeScript, React, Python, and AI integration. Portfolio showcasing full-stack applications, AI automation projects, and innovative web solutions.",
+  title: "Aprameya Kannan | Software Engineer",
+  description,
   keywords: [
     "Aprameya Kannan",
     "aprameyak",
@@ -32,17 +35,20 @@ export const metadata: Metadata = {
   authors: [{ name: "Aprameya Kannan" }],
   creator: "Aprameya Kannan",
   openGraph: {
-    title: "Aprameya Kannan",
-    description: "Full-stack web developer specializing in TypeScript, React, Python, and AI integration.",
+    title: "Aprameya Kannan | Software Engineer",
+    description,
     url: "https://aprameyakannan.com",
-    siteName: "Aprameya Kannan Portfolio",
+    siteName: "Aprameya Kannan",
     locale: "en_US",
-    type: "website",
+    type: "profile",
+    firstName: "Aprameya",
+    lastName: "Kannan",
+    username: "aprameyak",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Aprameya Kannan",
-    description: "Full-stack web developer specializing in TypeScript, React, Python, and AI integration.",
+    card: "summary",
+    title: "Aprameya Kannan | Software Engineer",
+    description,
   },
   robots: {
     index: true,
@@ -66,14 +72,18 @@ export const metadata: Metadata = {
   },
 }
 
-const jsonLd = {
-  "@context": "https://schema.org",
+const person = {
   "@type": "Person",
+  "@id": "https://aprameyakannan.com/#person",
   name: "Aprameya Kannan",
+  givenName: "Aprameya",
+  familyName: "Kannan",
   alternateName: "aprameyak",
-  jobTitle: "Full-Stack Web Developer",
+  description,
+  jobTitle: "Software Engineer",
   email: "aprameyakannan@gmail.com",
   url: "https://aprameyakannan.com",
+  affiliation: { "@type": "CollegeOrUniversity", name: "University of Maryland" },
   sameAs: [
     "https://www.linkedin.com/in/aprameyak",
     "https://github.com/aprameyak"
@@ -87,6 +97,26 @@ const jsonLd = {
     "API Integration",
     "Database Integration"
   ]
+}
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://aprameyakannan.com/#website",
+      name: "Aprameya Kannan",
+      url: "https://aprameyakannan.com",
+    },
+    {
+      "@type": "ProfilePage",
+      url: "https://aprameyakannan.com",
+      name: "Aprameya Kannan",
+      isPartOf: { "@id": "https://aprameyakannan.com/#website" },
+      mainEntity: { "@id": "https://aprameyakannan.com/#person" },
+    },
+    person,
+  ],
 }
 
 export default function RootLayout({
