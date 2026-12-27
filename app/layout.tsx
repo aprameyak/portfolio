@@ -99,6 +99,21 @@ const person = {
   ]
 }
 
+const projects = [
+  ["Nara", "Automated security vulnerability scanner with analysis and prioritization."],
+  ["chalkline", "Pins each line of a contractor's quote to a 3D model."],
+  ["Pathos", "Real-time face recognition and emotion classification system."],
+  ["PhilaWatch", "Crime data visualization and public safety analytics platform."],
+  ["IronMiner", "Workplace safety monitoring with PPE detection and zone analysis."],
+  ["DataVision", "Turns data into real-time business insights and visualizations."],
+].map(([name, summary]) => ({
+  "@type": "SoftwareSourceCode",
+  name,
+  description: summary,
+  codeRepository: `https://github.com/aprameyak/${name}`,
+  contributor: { "@id": "https://aprameyakannan.com/#person" },
+}))
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -116,6 +131,7 @@ const jsonLd = {
       mainEntity: { "@id": "https://aprameyakannan.com/#person" },
     },
     person,
+    ...projects,
   ],
 }
 
