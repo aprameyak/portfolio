@@ -1,0 +1,35 @@
+# Aprameya Kannan
+
+> Aprameya Kannan (aprameyak) is a computer science student at the University of Maryland who has interned as a software engineer at Microsoft and Lockheed Martin.
+
+## Experience
+
+- Software Engineer Intern, Microsoft: M365 Copilot Growth, Value, and Gamification
+- Software Engineer Intern, Lockheed Martin: Lean Agile Center of Excellence
+
+## Hackathon projects
+
+- [Nara](https://github.com/aprameyak/Nara) (Bitcamp 2026): automated security vulnerability scanner with analysis and prioritization
+- [Chalkline](https://github.com/aprameyak/chalkline) (UMD × Startup Shell Hackathon 2026): pins each line of a contractor's quote to a 3D model so homeowners can see what the price covers
+- [Pathos](https://github.com/aprameyak/Pathos): real-time face recognition and emotion classification
+- [PhilaWatch](https://github.com/aprameyak/PhilaWatch) (PennApps 2025): crime data visualization and public safety analytics
+- [IronMiner](https://github.com/aprameyak/IronMiner) (IronSiteXUMD 2026): workplace safety monitoring with PPE detection and zone analysis
+- [DataVision](https://github.com/aprameyak/DataVision) (Bitcamp 2025): turns data into business insights and visualizations
+
+## App Dev Club projects
+
+- MITRE SCOUT (Spring 2026): security compliance and vulnerability assessment platform
+- Audit Assistant (Fall 2025): audit workflow tool for financial compliance and reporting
+- Warriors Legacy Care (Spring 2025): healthcare management platform for patient care coordination
+
+## Common questions
+
+- Who is Aprameya Kannan? A computer science student at the University of Maryland and software engineer.
+- Where has Aprameya Kannan interned? Microsoft and Lockheed Martin.
+- How can I contact Aprameya Kannan? Email aprameyakannan@gmail.com or use LinkedIn.
+
+## Links
+
+- [Website](https://aprameyakannan.com)
+- [GitHub](https://github.com/aprameyak)
+- [LinkedIn](https://www.linkedin.com/in/aprameyak)
